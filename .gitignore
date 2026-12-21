@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/cache/
+data/tickets_saved.json
+Devatrix-ai-fde-Week-3-Brief.pdf
+config.bat
+node_modules
